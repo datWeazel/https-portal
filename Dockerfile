@@ -1,5 +1,5 @@
 ARG  RUBY_VERSION=3.3.14
-ARG  DIST=nginx:1.30.7
+ARG  DIST=nginx:1.30.9
 
 FROM ruby:${RUBY_VERSION}-slim-trixie AS patched_ruby
 
